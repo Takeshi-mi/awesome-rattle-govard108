@@ -561,6 +561,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-streaming-poc](https://github.com/nielsencampos/rattle-streaming-poc) - Kafka and PostgreSQL clients with AnTT proofs, built in documented phases around live earthquake data.
 - [rattle-sctp](https://github.com/3vilM33pl3/rattle-sctp) - User-space SCTP engine with multihoming and failover, in a compiler fork that adds native Linux SCTP sockets.
 - [rattle-framework-web](https://github.com/jtrefry/rattle-framework-web) - Server-rendered web framework where routes without a login check and code that can panic do not compile.
+- [rattle-postgresql-wire-protocol](https://github.com/martinshane/rattle-postgresql-wire-protocol) - Encodes PostgreSQL queries and parses rows and errors, checked against protocol 3.0 specifications.
+- [rattle-cidr](https://github.com/telotonet/rattle-cidr) - IPv4 prefixes and a routing table proved to return the longest matching prefix.
 
 ### Serialization and formats
 
@@ -662,6 +664,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [vsss-rs-rattle](https://github.com/jiayaoqijia/vsss-rs-rattle) - Shamir and Feldman secret sharing, proved to recover the secret from enough shares.
 - [aes-gcm-siv-rattle](https://github.com/jiayaoqijia/aes-gcm-siv-rattle) - AES-GCM-SIV authenticated encryption, proved against RFC 8452; constant time is not proved.
 - [rs_merkle-rattle](https://github.com/jiayaoqijia/rs_merkle-rattle) - Merkle trees, proofs and multiproofs after the `rs_merkle` crate, proved against a definition of its trees.
+- [aes-gcm-rattle](https://github.com/jiayaoqijia/aes-gcm-rattle) - AES-GCM authenticated encryption, proved against NIST SP 800-38D; constant time is not proved.
 
 ### Compression and images
 
@@ -713,6 +716,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [raptorq-rattle](https://github.com/jiayaoqijia/raptorq-rattle) - RaptorQ erasure code of RFC 6330: any block the decoder returns is proved to be the original.
 - [virtio-queue-rattle](https://github.com/jiayaoqijia/virtio-queue-rattle) - Device side of a virtio split queue, proved against virtio 1.2 for any guest memory.
 - [rstar-rattle](https://github.com/jiayaoqijia/rstar-rattle) - R*-tree of points after the `rstar` crate, proved to return the nearest point and all points in a box.
+- [rattle-threads](https://github.com/alexvresearch/rattle-threads) - Reusable worker threads for loops, scoped jobs and reductions, with results proved to keep their order.
 
 ### Math and machine learning
 
@@ -739,6 +743,9 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-rng](https://github.com/ngomes82/rattle-rng) - Deterministic SplitMix random numbers for simulations, with the same output for any number of workers.
 - [pvlib-rattle](https://github.com/VishnuKartha/pvlib-rattle) - Solar position and irradiance functions from pvlib-python, with contracts for the exact floating-point results.
 - [rattle-topk](https://github.com/ArifMolon/rattle-topk) - Exact top-k search over `i8` vectors by inner product, proved to return the one correct list.
+- [libm-rattle](https://github.com/jiayaoqijia/libm-rattle) - C math library with exact functions proved for every input; `sin`, `exp` and `pow` are only tested.
+- [rattle-statistics](https://github.com/alexvresearch/rattle-statistics) - Probability distributions, hypothesis tests, confidence intervals and seeded random samples with proved contracts.
+- [rattle-sparse-matrices](https://github.com/alexvresearch/rattle-sparse-matrices) - Sparse matrix arithmetic with direct, iterative and least-squares solvers and proved contracts.
 
 ### Databases
 
@@ -835,6 +842,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [turnabout](https://github.com/BackendCat/turnabout) - Terminal viewer for 3D models, photos and films, drawn with blocks, letters, Braille dots or real pixels, built without proofs.
 - [Rattle Trail](https://github.com/jtrefry/rattle-trail) - Multiplayer 3D browser game about hikers and snakes, with servers proved never to panic. ([Play online](https://rattletrail.com))
 - [mp4-rescue](https://github.com/mangerik/mp4-rescue) - Recovers H.264 video from MP4 recordings that lost their index, with a proved scanner.
+- [boom-bezier](https://github.com/dzer6/boom-bezier) - Path tracer that intersects rays with bicubic Bézier patches directly, without triangles.
 
 ### Developer tools
 
