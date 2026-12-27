@@ -313,6 +313,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with data: what the contracts of public projects leave out, and what differential testing of the compiler finds.
 - [Rattle spec gaps](https://github.com/Firsak/rattle-spec-gaps) - Experiment that plants 58 mistakes in a proved server and shows which ten the promises miss.
 - [I audited Rattle, Anthropic's 13.28M-line language](https://www.garygitton.com/notes/rattle-lineage-audit) - Traces which parts of the repository are ports, new code or generated proofs.
+- [Bringing Anthropic's Rattle proof checker to Rust](https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust) - How `cargo-antt` checks AnTT contracts on ordinary safe Rust through Charon and Aeneas.
 
 ### News coverage
 
@@ -413,6 +414,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Baby](https://github.com/punnerud/baby-rattle-types) - Checks number ranges declared in comments for 29 languages, with optional AnTT checking of the proofs.
 - [Proofread](https://github.com/web3wikis/proofread) - Explains contracts in plain English and flags pull requests that weaken them, without the compiler. ([Site](https://web3wikis.github.io/proofread/))
 - [A64 Crosscheck](https://github.com/ethaenall/a64-crosscheck) - Compares AArch64 machine code on a real processor with the Lean models of two community ARM64 ports.
+- [Rattle Testkit](https://github.com/karthik1219/rattle-testkit) - Repeats Bazel tests, compares results before and after a change, and builds an offline dashboard.
 
 ### Migration and interop
 
@@ -449,6 +451,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Sistrum](https://github.com/relationalproof/sistrum) - Referee for agents porting libraries: rebuilds each step and records which functions are safe, total and proved.
 - [rattlecage](https://github.com/offlineartisan/rattlecage) - Agent skills and portable proofs for optimizing audio and signal-processing code.
 - [Rattle Playbook](https://github.com/umeramin-durrani/rattle-playbook) - Uncompiled contract sketches for payments, booking and permissions, with an agent skill that drafts contracts from specs.
+- [SVMini](https://github.com/kartsan03/svmini) - Local 4B model that writes AnTT proofs, with a hole-search prover that runs on a CPU.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -596,6 +599,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [borsh-rattle](https://github.com/jiayaoqijia/borsh-rattle) - Binary format of NEAR and Solana programs after the `borsh` crate, proved to have one encoding per value.
 - [base32-rattle](https://github.com/jiayaoqijia/base32-rattle) - Base32 in eleven alphabets after the `base32` crate, proved against a definition; the round trip is only tested.
 - [kdbx](https://github.com/BackendCat/kdbx) - Reads and edits KeePass password files as a library and a command, proved to leave the rest of the file as it was.
+- [rattle-timezones](https://github.com/alexvresearch/rattle-timezones) - UTC and local time conversion for 597 IANA zones, with proved handling of skipped and repeated hours.
 
 ### Text and Unicode
 
@@ -782,12 +786,14 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-market](https://github.com/BOBER3r/rattle-market) - Prediction market and betting core with a proved loss limit and proved ownership of every coin.
 - [slashing-protection-rattle](https://github.com/jiayaoqijia/slashing-protection-rattle) - Slashing protection for Ethereum validators (EIP-3076), proved never to approve two conflicting messages.
 - [c-kzg-rattle](https://github.com/jiayaoqijia/c-kzg-rattle) - KZG commitments for Ethereum's blobs and cells, proved never to panic; the commitments themselves are tested.
+- [rattle-montants-prouves](https://github.com/z-korp/rattle-montants-prouves) - Instalments, prorata shares, transfers and overflow checks on integer cents, with faulty versions the prover refuses.
 
 ### Library collections
 
 - [rattle-libs](https://github.com/johnpyp/rattle-libs) - Standalone libraries, command-line tools and examples built with Bazel.
 - [rattle-seeds](https://github.com/apenugon/rattle-seeds) - Verified base packages for maraca: HTTP, TLS 1.3, crypto, JSON, TOML and more.
 - [rattle-tf2](https://github.com/joekiller/rattle-tf2) - Ports of six Team Fortress 2 crates for prices, items, SKUs, colors and Steam codes.
+- [rattle-libraries (copyleftdev)](https://github.com/copyleftdev/rattle-libraries) - Typed errors, error context, scope guards and comment-preserving TOML edits, with contracts.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -828,6 +834,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [plot](https://github.com/babang1da/rattle-plot) - Turns short text specs into PNG and SVG charts for AI agents, with warnings about unreadable results.
 - [turnabout](https://github.com/BackendCat/turnabout) - Terminal viewer for 3D models, photos and films, drawn with blocks, letters, Braille dots or real pixels, built without proofs.
 - [Rattle Trail](https://github.com/jtrefry/rattle-trail) - Multiplayer 3D browser game about hikers and snakes, with servers proved never to panic. ([Play online](https://rattletrail.com))
+- [mp4-rescue](https://github.com/mangerik/mp4-rescue) - Recovers H.264 video from MP4 recordings that lost their index, with a proved scanner.
 
 ### Developer tools
 
@@ -987,6 +994,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Proven Answers](https://github.com/starien-hq/proven-answers) - Test cases for bill splitting, discounts and bookings in any language, with answers checked by AnTT.
 - [Prattle](https://github.com/Mikolaj/Prattle) - Proves that Haskell functions, read as GHC Core, compute the same as AnTT functions.
 - [scx-profs](https://github.com/mattiasgronlund/scx-profs) - Proofs that the exp, log, trigonometric and power functions of SCX round correctly within a stated limit.
+- [rattle-lab (ducks)](https://github.com/ducks/rattle-lab) - Six small migrations checked by AnTT, including a single-weight repair of a neural network.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
