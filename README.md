@@ -252,6 +252,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [setup-rattle (rattle-tools)](https://github.com/rattle-tools/setup-rattle) - GitHub Action that installs a precompiled toolchain.
 - [setup-rattle (CS21B043)](https://github.com/CS21B043/setup-rattle) - GitHub Action with a hash-checked compiler that proves and builds your code.
 - [rattle-action](https://github.com/KevinTCoughlin/rattle-action) - Reusable workflow that builds code with both Rust and Rattle.
+- [Rattlery action](https://github.com/rattlery/action) - GitHub Action that proves packages on pull requests and publishes them to the Rattlery registry without stored keys.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -273,6 +274,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Learn Rattle](https://www.gcjana.in/courses/learn-rattle/) - Free course in 19 chapters with 59 proof exercises that AnTT checks in the browser.
 - [AnTT Reader](https://github.com/starius/anttapp) - Offline Android course in English and Russian on reading AnTT statements, with 66 lessons and 155 exercises.
 - [Code That Carries Its Proof](https://github.com/ldicocco/Code-That-Carries-Its-Proof) - Book for Rust programmers on dependent types, contracts and proofs, comparing AnTT with Lean 4.
+- [Rattle documentation (rattle-foundation)](https://github.com/rattle-foundation/docs) - Guided lessons on contracts, loops and lemmas with recorded compiler output, for the foundation's fork. ([Site](https://docs.rattlefoundation.org))
 
 ### Tutorials and examples
 
@@ -746,6 +748,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [libm-rattle](https://github.com/jiayaoqijia/libm-rattle) - C math library with exact functions proved for every input; `sin`, `exp` and `pow` are only tested.
 - [rattle-statistics](https://github.com/alexvresearch/rattle-statistics) - Probability distributions, hypothesis tests, confidence intervals and seeded random samples with proved contracts.
 - [rattle-sparse-matrices](https://github.com/alexvresearch/rattle-sparse-matrices) - Sparse matrix arithmetic with direct, iterative and least-squares solvers and proved contracts.
+- [crypto-bigint-rattle](https://github.com/jiayaoqijia/crypto-bigint-rattle) - Fixed-size integers and Montgomery arithmetic after the `crypto-bigint` crate, proved exact; constant time is not proved.
 
 ### Databases
 
