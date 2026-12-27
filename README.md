@@ -272,6 +272,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [A Tour of Rattle](https://github.com/garyriver/tour-of-rattle) - Twenty interactive lessons that compile in the browser and show proof goals and assembly. ([Site](https://garyriver.github.io/tour-of-rattle/))
 - [Learn Rattle](https://www.gcjana.in/courses/learn-rattle/) - Free course in 19 chapters with 59 proof exercises that AnTT checks in the browser.
 - [AnTT Reader](https://github.com/starius/anttapp) - Offline Android course in English and Russian on reading AnTT statements, with 66 lessons and 155 exercises.
+- [Code That Carries Its Proof](https://github.com/ldicocco/Code-That-Carries-Its-Proof) - Book for Rust programmers on dependent types, contracts and proofs, comparing AnTT with Lean 4.
 
 ### Tutorials and examples
 
@@ -431,6 +432,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [pyttle](https://github.com/thevilledev/pyttle) - Framework for Python extension modules in the style of PyO3, tested but not proved.
 - [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) - Translates scalar functions to `no_std` Rust for 32-bit RISC-V and checks the machine code in Lean.
 - [rattle-boundary](https://github.com/Folch/rattle-boundary) - Generates runtime checks from contracts for Rust code that calls Rattle libraries.
+- [rattle2](https://github.com/kixel-ai/rattle2) - Translates proved MIR to Rust, and experimentally to LLVM, TypeScript and WebAssembly, for other platforms.
 
 ### AI agents and skills
 
@@ -678,6 +680,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [zip-rattle](https://github.com/jiayaoqijia/zip-rattle) - ZIP reader and writer with stored and DEFLATE members, with proved records and checksums; the archive code is tested.
 - [zstream-rt](https://github.com/dkturingfz/zstream-rt) - Streaming gzip, zlib and DEFLATE decoder and encoder in bounded memory, with proved contracts.
 - [rattle-vc-diff](https://github.com/Muhammad-B-Sayed/rattle-vc-diff) - VCDIFF patch decoder with scalar, AVX2 and AVX-512 cores, each proved to match one reference decoder.
+- [rattle-compression](https://github.com/alexvresearch/rattle-compression) - GZIP, zlib, DEFLATE, Snappy, LZ4 and Zstandard, proved to decode whatever they encode.
+- [showexif-engine](https://github.com/kestereverts/showexif-engine) - Reads photo metadata and writes clean copies in WebAssembly, ported from parts of ExifTool, proved panic-free.
 
 ### Data structures
 
@@ -745,6 +749,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [LemmaDB](https://github.com/reachjalil/lemmadb) - Small PostgreSQL-compatible database with AnTT proofs of its design; the code is tested, not proved.
 - [redb-rattle](https://github.com/jiayaoqijia/redb-rattle) - Embedded key-value store after `redb`, with a proof that a crash keeps the old or new state.
 - [rattle-store](https://github.com/papaonlegs/rattle-store) - Durable typed record store with secondary indexes, atomic batches and crash recovery, built on rattle-journal.
+- [rattle-query](https://github.com/alexvresearch/rattle-query) - SQL `SELECT` engine for in-memory tables with joins, grouping and subqueries, compared with SQLite.
 
 ### Graphics, UI and physics
 
@@ -822,6 +827,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [euchre-rattle](https://github.com/leifhauskendev/euchre-rattle) - Pfeffer card game with proved rules and a proved double-dummy solver, playable in a web app.
 - [plot](https://github.com/babang1da/rattle-plot) - Turns short text specs into PNG and SVG charts for AI agents, with warnings about unreadable results.
 - [turnabout](https://github.com/BackendCat/turnabout) - Terminal viewer for 3D models, photos and films, drawn with blocks, letters, Braille dots or real pixels, built without proofs.
+- [Rattle Trail](https://github.com/jtrefry/rattle-trail) - Multiplayer 3D browser game about hikers and snakes, with servers proved never to panic. ([Play online](https://rattletrail.com))
 
 ### Developer tools
 
@@ -902,6 +908,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [RattleN64](https://github.com/wharlewts/rattlen64) - Headless Nintendo 64 hardware model with proved crates, tested on hardware test ROMs; draws no picture yet.
 - [rattle-os](https://github.com/agupta/rattle-os) - Operating system with its own desktop, TLS stack and web browser, partly proved, running under QEMU.
 - [kernel-rattle](https://github.com/jiayaoqijia/kernel-rattle) - Small x86-64 kernel that runs static Linux programs in QEMU, with proved memory isolation between them.
+- [Verne](https://github.com/crutcher/verne) - Interpreter for the core of the Julia language, proved against its specification and compared with Julia.
+- [Rattle Fitch](https://github.com/andrw-r/fol-proof-checker-rattle) - Checker for Fitch-style first-order logic proofs, with a partly proved core and 144 test cases.
 
 ### AI and agents
 
