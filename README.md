@@ -373,6 +373,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattlebell](https://github.com/rattlebell/rattlebell) - Security-focused package manager and registry with the `bell` CLI. ([Registry](https://rattlebell.com))
 - [Rattlery](https://rattlery.dev) - Package hub with a public log of signed uploads, proof re-checks of each version and the rtly client.
 - [rattle-registry](https://github.com/papaonlegs/rattle-registry) - Unofficial Bazel module registry that resolves libraries by version and checks hashes and sources. ([Registry](https://rattle.onle.gs))
+- [rack](https://github.com/rattlerack/rack) - Package manager and build tool with a prebuilt toolchain, sandboxed builds and a signed registry that rechecks proofs. ([Registry](https://rattlerack.com))
 
 ### Verification and auditing
 
@@ -553,6 +554,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-osc7501](https://github.com/RattleNative/rattle-osc7501) - Program Status Protocol (OSC 7501) codec, stream scanner and record store for terminals, with AnTT contracts.
 - [rattlevel](https://github.com/rattlebell/rattlevel) - Laravel-style web framework with routing, models, queues, mail and views, without contracts so far.
 - [rattle-streaming-poc](https://github.com/nielsencampos/rattle-streaming-poc) - Kafka and PostgreSQL clients with AnTT proofs, built in documented phases around live earthquake data.
+- [rattle-sctp](https://github.com/3vilM33pl3/rattle-sctp) - User-space SCTP engine with multihoming and failover, in a compiler fork that adds native Linux SCTP sockets.
+- [rattle-framework-web](https://github.com/jtrefry/rattle-framework-web) - Server-rendered web framework where routes without a login check and code that can panic do not compile.
 
 ### Serialization and formats
 
@@ -614,6 +617,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [ttf-parser-rattle](https://github.com/jiayaoqijia/ttf-parser-rattle) - TrueType and OpenType font reader after the `ttf-parser` crate, proved never to panic or read outside the font.
 - [cssparser-rattle](https://github.com/jiayaoqijia/cssparser-rattle) - CSS tokenizer and serializers after the `cssparser` crate, proved against CSS Syntax Level 3.
 - [rattle-wordpiece](https://github.com/papaonlegs/rattle-wordpiece) - BERT WordPiece tokenizer proved total and panic-free, with output tested against Hugging Face tokenizers.
+- [forktongue](https://github.com/jowharshamshiri/forktongue) - International domain names (UTS #46) and Punycode, proved total and panic-free.
 
 ### Cryptography
 
@@ -673,6 +677,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [claxon-rattle](https://github.com/jiayaoqijia/claxon-rattle) - FLAC audio decoder after the `claxon` crate, with proved checksums, predictors and stereo decoding.
 - [zip-rattle](https://github.com/jiayaoqijia/zip-rattle) - ZIP reader and writer with stored and DEFLATE members, with proved records and checksums; the archive code is tested.
 - [zstream-rt](https://github.com/dkturingfz/zstream-rt) - Streaming gzip, zlib and DEFLATE decoder and encoder in bounded memory, with proved contracts.
+- [rattle-vc-diff](https://github.com/Muhammad-B-Sayed/rattle-vc-diff) - VCDIFF patch decoder with scalar, AVX2 and AVX-512 cores, each proved to match one reference decoder.
 
 ### Data structures
 
@@ -853,6 +858,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [evtx](https://github.com/BackendCat/evtx) - Reads Windows event logs on Linux and reports damaged, hidden or missing events.
 - [sigma-hits](https://github.com/BackendCat/sigma-hits) - Runs Sigma detection rules over Windows event logs and lists the rules that could not run.
 - [layertrail](https://github.com/BackendCat/layertrail) - Names files that a later layer of a container image deleted or replaced but that can still be read.
+- [rattle-pacman](https://github.com/BackendCat/rattle-pacman) - Reads Arch Linux packages, queries offline roots and plans installs; live upgrades are not supported.
 
 ### Servers and storage
 
@@ -894,6 +900,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Glassbox](https://github.com/foggysteam/glassbox) - RISC-V emulator proved against its rulebook that runs Linux and Doom and can rewind to any moment.
 - [Rill](https://github.com/yablokolabs/rill) - Small scripting language with a parser and tree-walking interpreter, built without proofs.
 - [RattleN64](https://github.com/wharlewts/rattlen64) - Headless Nintendo 64 hardware model with proved crates, tested on hardware test ROMs; draws no picture yet.
+- [rattle-os](https://github.com/agupta/rattle-os) - Operating system with its own desktop, TLS stack and web browser, partly proved, running under QEMU.
+- [kernel-rattle](https://github.com/jiayaoqijia/kernel-rattle) - Small x86-64 kernel that runs static Linux programs in QEMU, with proved memory isolation between them.
 
 ### AI and agents
 
