@@ -275,6 +275,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [AnTT Reader](https://github.com/starius/anttapp) - Offline Android course in English and Russian on reading AnTT statements, with 66 lessons and 155 exercises.
 - [Code That Carries Its Proof](https://github.com/ldicocco/Code-That-Carries-Its-Proof) - Book for Rust programmers on dependent types, contracts and proofs, comparing AnTT with Lean 4.
 - [Rattle documentation (rattle-foundation)](https://github.com/rattle-foundation/docs) - Guided lessons on contracts, loops and lemmas with recorded compiler output, for the foundation's fork. ([Site](https://docs.rattlefoundation.org))
+- [Rattle guidelines](https://github.com/segments-rs/rattle-guidelines) - Draft style guide of named rules for code, contracts, specifications and proofs, for people and coding agents.
 
 ### Tutorials and examples
 
@@ -629,6 +630,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [cssparser-rattle](https://github.com/jiayaoqijia/cssparser-rattle) - CSS tokenizer and serializers after the `cssparser` crate, proved against CSS Syntax Level 3.
 - [rattle-wordpiece](https://github.com/papaonlegs/rattle-wordpiece) - BERT WordPiece tokenizer proved total and panic-free, with output tested against Hugging Face tokenizers.
 - [forktongue](https://github.com/jowharshamshiri/forktongue) - International domain names (UTS #46) and Punycode, proved total and panic-free.
+- [globset-rattle](https://github.com/jiayaoqijia/globset-rattle) - Path globs after the `globset` crate, with a proved matcher; the glob parser is only tested.
 
 ### Cryptography
 
@@ -668,6 +670,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [aes-gcm-siv-rattle](https://github.com/jiayaoqijia/aes-gcm-siv-rattle) - AES-GCM-SIV authenticated encryption, proved against RFC 8452; constant time is not proved.
 - [rs_merkle-rattle](https://github.com/jiayaoqijia/rs_merkle-rattle) - Merkle trees, proofs and multiproofs after the `rs_merkle` crate, proved against a definition of its trees.
 - [aes-gcm-rattle](https://github.com/jiayaoqijia/aes-gcm-rattle) - AES-GCM authenticated encryption, proved against NIST SP 800-38D; constant time is not proved.
+- [light-poseidon-rattle](https://github.com/jiayaoqijia/light-poseidon-rattle) - Poseidon hash over BN254 with Circom parameters, proved equal to a definition from the paper.
 
 ### Compression and images
 
@@ -692,6 +695,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-vc-diff](https://github.com/Muhammad-B-Sayed/rattle-vc-diff) - VCDIFF patch decoder with scalar, AVX2 and AVX-512 cores, each proved to match one reference decoder.
 - [rattle-compression](https://github.com/alexvresearch/rattle-compression) - GZIP, zlib, DEFLATE, Snappy, LZ4 and Zstandard, proved to decode whatever they encode.
 - [showexif-engine](https://github.com/kestereverts/showexif-engine) - Reads photo metadata and writes clean copies in WebAssembly, ported from parts of ExifTool, proved panic-free.
+- [webp-rattle](https://github.com/autoformalize-everything/webp-rattle) - Port of the libwebp decoder, proved to give the pixels that the WebP specification gives.
 
 ### Data structures
 
@@ -750,6 +754,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-statistics](https://github.com/alexvresearch/rattle-statistics) - Probability distributions, hypothesis tests, confidence intervals and seeded random samples with proved contracts.
 - [rattle-sparse-matrices](https://github.com/alexvresearch/rattle-sparse-matrices) - Sparse matrix arithmetic with direct, iterative and least-squares solvers and proved contracts.
 - [crypto-bigint-rattle](https://github.com/jiayaoqijia/crypto-bigint-rattle) - Fixed-size integers and Montgomery arithmetic after the `crypto-bigint` crate, proved exact; constant time is not proved.
+- [rattle-random](https://github.com/martinshane/rattle-random) - Unbiased integer ranges and resumable shuffles from random words you supply, with proved equal counts.
 
 ### Databases
 
@@ -847,6 +852,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rattle Trail](https://github.com/jtrefry/rattle-trail) - Multiplayer 3D browser game about hikers and snakes, with servers proved never to panic. ([Play online](https://rattletrail.com))
 - [mp4-rescue](https://github.com/mangerik/mp4-rescue) - Recovers H.264 video from MP4 recordings that lost their index, with a proved scanner.
 - [boom-bezier](https://github.com/dzer6/boom-bezier) - Path tracer that intersects rays with bicubic Bézier patches directly, without triangles.
+- [starfish-rattle](https://github.com/bwikbs/starfish-rattle) - Browser engine port that renders static HTML and CSS pages to PNG, tested but not proved.
 
 ### Developer tools
 
@@ -884,6 +890,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [sigma-hits](https://github.com/BackendCat/sigma-hits) - Runs Sigma detection rules over Windows event logs and lists the rules that could not run.
 - [layertrail](https://github.com/BackendCat/layertrail) - Names files that a later layer of a container image deleted or replaced but that can still be read.
 - [rattle-pacman](https://github.com/BackendCat/rattle-pacman) - Reads Arch Linux packages, queries offline roots and plans installs; live upgrades are not supported.
+- [rattle-acl-engine](https://github.com/glebvmx/rattle-acl-engine) - Checks an IPv4 firewall change against operator rules, with a proof or a counterexample packet.
 
 ### Servers and storage
 
@@ -961,6 +968,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [eth-cl-rattle](https://github.com/alt-research/eth-cl-rattle) - Ethereum consensus core proved never to panic, tested on the official consensus tests.
 - [Barchan](https://github.com/Envy-Life/barchan) - Experimental compiler from proved functions to EVM bytecode through Yul.
 - [n42-ra](https://github.com/n42blockchain/n42-ra) - Research node for the N42 chain with its own EVM, consensus and storage, mostly unproved.
+- [celestia-rattle](https://github.com/celestiaorg/celestia-rattle) - Experimental Celestia full node and validator, with seven proved modules and tests against the Go releases.
 
 ### Science and engineering
 
