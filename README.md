@@ -445,7 +445,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [pyttle](https://github.com/thevilledev/pyttle) - Framework for Python extension modules in the style of PyO3, tested but not proved.
 - [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) - Translates scalar functions to `no_std` Rust for 32-bit RISC-V and checks the machine code in Lean.
 - [rattle-boundary](https://github.com/Folch/rattle-boundary) - Generates runtime checks from contracts for Rust code that calls Rattle libraries.
-- [rattle2](https://github.com/kixel-ai/rattle2) - Translates proved MIR to Rust, and experimentally to LLVM, TypeScript and WebAssembly, for other platforms.
+- [snek](https://github.com/kixel-ai/snek) - Translates proved MIR to Rust, and experimentally to LLVM, TypeScript and WebAssembly, for other platforms.
 - [PyRattle (QuicqDev)](https://github.com/QuicqDev/PyRattle) - Runs compiled programs from Python and exchanges text, bytes or JSON over standard I/O.
 - [rattle-it](https://github.com/emregundogdu0/Rattle_Anything) - Ports small Python functions with contracts that state everything the function computes.
 
