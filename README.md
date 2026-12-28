@@ -247,6 +247,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [rattle-azure-lab](https://github.com/lucebert/rattle-azure-lab) - Terraform setup for an Azure VM sized to build and test Rattle.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - CLI and MCP server for macOS that runs Rattle and AnTT in a Rosetta 2 container, on an SSH host or on Hetzner Cloud.
 - [rattle-docker](https://github.com/nwnuyhs/rattle-docker) - Docker image of the compiler with slim and proved builds, hash-verified.
+- [rattle-playground (Divij-Bhoj)](https://github.com/Divij-Bhoj/rattle-playground) - GitHub Codespaces setup that builds the compiler from source, with three small proved programs.
 
 ### Continuous integration
 
@@ -630,6 +631,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-cron](https://github.com/telotonet/rattle-cron) - Parser and matcher for five-field cron expressions, with the matcher proved against a specification.
 - [data-encoding-rattle](https://github.com/jiayaoqijia/data-encoding-rattle) - Hexadecimal, base32, base64 and custom alphabets after the `data-encoding` crate, with a proved round trip.
 - [bech32-rattle](https://github.com/jiayaoqijia/bech32-rattle) - Bech32, Bech32m and SegWit addresses after the `bech32` crate, with a proved round trip.
+- [alloy-rlp-rattle](https://github.com/jiayaoqijia/alloy-rlp-rattle) - Ethereum's RLP encoding after the `alloy-rlp` crate, proved to give each value one encoding.
 
 ### Text and Unicode
 
@@ -761,6 +763,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-intervals](https://github.com/telotonet/rattle-intervals) - Sets of `u64` intervals, proved to stay sorted, merged and exact.
 - [radix_trie-rattle](https://github.com/jiayaoqijia/radix_trie-rattle) - Radix trie after the `radix_trie` crate, with proved insertion, removal and longest-prefix lookup.
 - [itertools-rattle](https://github.com/jiayaoqijia/itertools-rattle) - Iterator adaptors after the `itertools` crate, with 23 methods proved against definitions on lists.
+- [reed-solomon-erasure-rattle](https://github.com/jiayaoqijia/reed-solomon-erasure-rattle) - Reed-Solomon storage shards after the `reed-solomon-erasure` crate, proved to recover from known losses.
 
 ### Math and machine learning
 
@@ -933,6 +936,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-pacman](https://github.com/BackendCat/rattle-pacman) - Reads Arch Linux packages, queries offline roots and plans installs; live upgrades are not supported.
 - [rattle-acl-engine](https://github.com/glebvmx/rattle-acl-engine) - Checks an IPv4 firewall change against operator rules, with a proof or a counterexample packet.
 - [Rattlepack](https://github.com/ananjaemin/rattlepack) - React Native bundler and hot-reload server for Apple silicon, with proved module graph rules.
+- [safe-archive](https://github.com/Fusilladin/rattle-safe-archive) - Moves files into a dated archive folder, proved never to ask Linux to delete or replace one.
 
 ### Servers and storage
 
@@ -1013,6 +1017,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Barchan](https://github.com/Envy-Life/barchan) - Experimental compiler from proved functions to EVM bytecode through Yul.
 - [n42-ra](https://github.com/n42blockchain/n42-ra) - Research node for the N42 chain with its own EVM, consensus and storage, mostly unproved.
 - [celestia-rattle](https://github.com/celestiaorg/celestia-rattle) - Experimental Celestia full node and validator, with seven proved modules and tests against the Go releases.
+- [rattle-eth](https://github.com/ivanmetrikin/rattle-eth) - Ethereum execution client with JSON-RPC and peer sync, tested on official fixtures and mostly unproved.
 
 ### Science and engineering
 
@@ -1026,6 +1031,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [zhl16c-rattle](https://github.com/hirokifukui/zhl16c-rattle) - No-decompression limit of the Bühlmann ZHL-16C diving model with proved error bounds, not for diving.
 - [Proof chip](https://github.com/Vivek0712/proof-chip) - RISC-V core in Verilog checked against the specification, with a proved expression compiler that runs on it.
 - [never-both-green](https://github.com/hellosifat-dev/never-both-green) - Traffic signal controller proved never to let two conflicting directions go at once.
+- [ifc-rattle](https://github.com/LTplus-AG/ifc-rattle) - Checks IFC building models against their schema, with a proved parser and rule evaluator. ([Site](https://certify.ifclite.dev))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1060,6 +1066,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [scx-profs](https://github.com/mattiasgronlund/scx-profs) - Proofs that the exp, log, trigonometric and power functions of SCX round correctly within a stated limit.
 - [rattle-lab (ducks)](https://github.com/ducks/rattle-lab) - Six small migrations checked by AnTT, including a single-weight repair of a neural network.
 - [rattle-ptx](https://github.com/AjayCSE29/rattle-ptx) - Model of NVIDIA PTX kernels with proofs of memory bounds, barriers and the lowering of one kernel.
+- [Roadrunner](https://github.com/pestamichael-max/roadrunner) - Partial C++ checker of exported AnTT proofs that recomputes digests and lists what it could not judge.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -1077,6 +1084,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that measure how often LLM answers pass every test but are not proved.
 - [rattle-zlib-energy](https://github.com/chakib-belgaid/rattle-zlib-energy) - CPU energy of the verified zlib and its proof checks against Rust and Python, with raw data.
 - [lang-bench](https://github.com/zifter/lang-bench) - Six algorithms in Rattle, C++, Rust, Go and Python, timed on cloud x86 and also written by an agent.
+- [blood-bench](https://github.com/raniellimontagna/blood-bench) - One HTTP and SQLite API in Blood, Rattle, Rust, Go and Node, with load and crash tests.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
