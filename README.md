@@ -295,6 +295,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [rattle-todo](https://github.com/jtrefry/rattle-todo) - Complete small program to read: command-line todo list with modules, a crash-safe file store and tests.
 - [Rattle guide (Japanese)](https://github.com/t-keisuke-0/study_rattle) - Eight-step beginner course with diagrams, quizzes and fill-in exercises that run in the browser. ([Site](https://t-keisuke-0.github.io/study_rattle/))
 - [Rattle with Your AI](https://github.com/Phil-Lambda/rattle-with-your-ai) - Companion code of a book: three apps built in stages, exercises, and 55 packages the compiler refuses on purpose.
+- [Rattle Algorithms](https://github.com/BBOSdotAI/rattle-algorithms) - Searching, sorting and other classic algorithms with proofs, plus broken variants the prover rejects. ([Site](https://bbosdotai.github.io/rattle-algorithms/))
 
 ### Playgrounds
 
@@ -492,6 +493,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-player](https://github.com/babasha/rattle-player) - Interprets single-threaded Linux programs on Windows without WSL, tested against Linux but not verified.
 - [rattle-vspa](https://github.com/jost249/rattle-vspa) - Backend for the NXP VSPA2 vector DSP, with a Lean model, proved kernels and a fast simulator.
 - [Rattle Core](https://github.com/oxura/rattle-core) - Toolchain for Android apps with an ARM64 compiler, UI library, hot reload and a language server.
+- [rattle-elf2exe](https://github.com/aggregat-4-cl/rattle-elf2exe) - Packs a static Linux executable into one Windows `.exe` that translates its system calls.
 
 ### Browser and WebAssembly
 
@@ -584,6 +586,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-framework-upload](https://github.com/jtrefry/rattle-framework-upload) - Streams form uploads to disk with size limits and random file names.
 - [rattle-framework-email](https://github.com/jtrefry/rattle-framework-email) - Builds email messages, refuses header injection and sends them through a local mail server.
 - [discord.rt](https://github.com/discord-rt/discord.rt) - Discord bot library with gateway, REST, slash commands and voice; protocol parts are proved, the main library is not.
+- [tungstenite-rattle](https://github.com/jiayaoqijia/tungstenite-rattle) - WebSocket client and server without TLS, with proved frames and messages and a tested handshake.
 
 ### Serialization and formats
 
@@ -699,6 +702,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [der-rattle](https://github.com/jiayaoqijia/der-rattle) - Strict DER after the `der`, `spki` and `pkcs8` crates, proved to give each value one encoding.
 - [p384-rattle](https://github.com/jiayaoqijia/p384-rattle) - ECDSA signature verification on P-384, proved against FIPS 186-5.
 - [hmac-rattle](https://github.com/jiayaoqijia/hmac-rattle) - HMAC and PBKDF2 over SHA-2 after the `hmac` and `pbkdf2` crates, proved against RFC 2104 and RFC 8018.
+- [bls12_381-rattle](https://github.com/jiayaoqijia/bls12_381-rattle) - BLS12-381 curve, pairing and signatures, proved never to panic, with proved field arithmetic.
+- [x448-rattle](https://github.com/jiayaoqijia/x448-rattle) - X448 key exchange after the `x448` crate, proved against RFC 7748.
 
 ### Compression and images
 
@@ -973,6 +978,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [kernel-rattle](https://github.com/jiayaoqijia/kernel-rattle) - Small x86-64 kernel that runs static Linux programs in QEMU, with proved memory isolation between them.
 - [Verne](https://github.com/crutcher/verne) - Interpreter for the core of the Julia language, proved against its specification and compared with Julia.
 - [Rattle Fitch](https://github.com/andrw-r/fol-proof-checker-rattle) - Checker for Fitch-style first-order logic proofs, with a partly proved core and 144 test cases.
+- [bytcraftvm](https://github.com/bytcraftdev/bytcraftvm) - Small bytecode VM for AI agent tool calls, with fixed memory and fuel limits and proved termination.
 
 ### AI and agents
 
@@ -1070,6 +1076,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattlebench](https://github.com/rattle-stack/rattlebench) - Offline benchmark of coding agents on contract implementation, review and proof repair.
 - [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that measure how often LLM answers pass every test but are not proved.
 - [rattle-zlib-energy](https://github.com/chakib-belgaid/rattle-zlib-energy) - CPU energy of the verified zlib and its proof checks against Rust and Python, with raw data.
+- [lang-bench](https://github.com/zifter/lang-bench) - Six algorithms in Rattle, C++, Rust, Go and Python, timed on cloud x86 and also written by an agent.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
