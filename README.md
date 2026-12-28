@@ -441,6 +441,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-boundary](https://github.com/Folch/rattle-boundary) - Generates runtime checks from contracts for Rust code that calls Rattle libraries.
 - [rattle2](https://github.com/kixel-ai/rattle2) - Translates proved MIR to Rust, and experimentally to LLVM, TypeScript and WebAssembly, for other platforms.
 - [PyRattle (QuicqDev)](https://github.com/QuicqDev/PyRattle) - Runs compiled programs from Python and exchanges text, bytes or JSON over standard I/O.
+- [rattle-it](https://github.com/emregundogdu0/Rattle_Anything) - Ports small Python functions with contracts that state everything the function computes.
 
 ### AI agents and skills
 
@@ -570,6 +571,10 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-framework-web](https://github.com/jtrefry/rattle-framework-web) - Server-rendered web framework where routes without a login check and code that can panic do not compile.
 - [rattle-postgresql-wire-protocol](https://github.com/martinshane/rattle-postgresql-wire-protocol) - Encodes PostgreSQL queries and parses rows and errors, checked against protocol 3.0 specifications.
 - [rattle-cidr](https://github.com/telotonet/rattle-cidr) - IPv4 prefixes and a routing table proved to return the longest matching prefix.
+- [rattle-web (martinshane)](https://github.com/martinshane/rattle-web) - Website starter with a proved HTTP request parser, response builder and HTML escaping.
+- [rattle-framework-jobs](https://github.com/jtrefry/rattle-framework-jobs) - Background jobs saved in the same change as the app's data, without a separate queue server.
+- [rattle-framework-upload](https://github.com/jtrefry/rattle-framework-upload) - Streams form uploads to disk with size limits and random file names.
+- [rattle-framework-email](https://github.com/jtrefry/rattle-framework-email) - Builds email messages, refuses header injection and sends them through a local mail server.
 
 ### Serialization and formats
 
@@ -636,6 +641,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-wordpiece](https://github.com/papaonlegs/rattle-wordpiece) - BERT WordPiece tokenizer proved total and panic-free, with output tested against Hugging Face tokenizers.
 - [forktongue](https://github.com/jowharshamshiri/forktongue) - International domain names (UTS #46) and Punycode, proved total and panic-free.
 - [globset-rattle](https://github.com/jiayaoqijia/globset-rattle) - Path globs after the `globset` crate, with a proved matcher; the glob parser is only tested.
+- [rattle-glob-matcher](https://github.com/martinshane/rattle-glob-matcher) - Glob matching over bytes, with a proof that escaped text matches only itself.
 
 ### Cryptography
 
@@ -677,6 +683,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [aes-gcm-rattle](https://github.com/jiayaoqijia/aes-gcm-rattle) - AES-GCM authenticated encryption, proved against NIST SP 800-38D; constant time is not proved.
 - [light-poseidon-rattle](https://github.com/jiayaoqijia/light-poseidon-rattle) - Poseidon hash over BN254 with Circom parameters, proved equal to a definition from the paper.
 - [rattle-sha256](https://github.com/martinshane/rattle-sha256) - One-shot and streaming SHA-256, proved against FIPS 180-4.
+- [der-rattle](https://github.com/jiayaoqijia/der-rattle) - Strict DER after the `der`, `spki` and `pkcs8` crates, proved to give each value one encoding.
+- [p384-rattle](https://github.com/jiayaoqijia/p384-rattle) - ECDSA signature verification on P-384, proved against FIPS 186-5.
 
 ### Compression and images
 
