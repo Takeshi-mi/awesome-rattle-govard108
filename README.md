@@ -575,6 +575,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-framework-jobs](https://github.com/jtrefry/rattle-framework-jobs) - Background jobs saved in the same change as the app's data, without a separate queue server.
 - [rattle-framework-upload](https://github.com/jtrefry/rattle-framework-upload) - Streams form uploads to disk with size limits and random file names.
 - [rattle-framework-email](https://github.com/jtrefry/rattle-framework-email) - Builds email messages, refuses header injection and sends them through a local mail server.
+- [discord.rt](https://github.com/discord-rt/discord.rt) - Discord bot library with gateway, REST, slash commands and voice; protocol parts are proved, the main library is not.
 
 ### Serialization and formats
 
@@ -616,6 +617,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-timezones](https://github.com/alexvresearch/rattle-timezones) - UTC and local time conversion for 597 IANA zones, with proved handling of skipped and repeated hours.
 - [rattle-cobs](https://github.com/telotonet/rattle-cobs) - COBS byte framing, proved to read back what it wrote and to output no zeros.
 - [rattle-cron](https://github.com/telotonet/rattle-cron) - Parser and matcher for five-field cron expressions, with the matcher proved against a specification.
+- [data-encoding-rattle](https://github.com/jiayaoqijia/data-encoding-rattle) - Hexadecimal, base32, base64 and custom alphabets after the `data-encoding` crate, with a proved round trip.
 
 ### Text and Unicode
 
@@ -685,6 +687,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-sha256](https://github.com/martinshane/rattle-sha256) - One-shot and streaming SHA-256, proved against FIPS 180-4.
 - [der-rattle](https://github.com/jiayaoqijia/der-rattle) - Strict DER after the `der`, `spki` and `pkcs8` crates, proved to give each value one encoding.
 - [p384-rattle](https://github.com/jiayaoqijia/p384-rattle) - ECDSA signature verification on P-384, proved against FIPS 186-5.
+- [hmac-rattle](https://github.com/jiayaoqijia/hmac-rattle) - HMAC and PBKDF2 over SHA-2 after the `hmac` and `pbkdf2` crates, proved against RFC 2104 and RFC 8018.
 
 ### Compression and images
 
@@ -771,6 +774,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-sparse-matrices](https://github.com/alexvresearch/rattle-sparse-matrices) - Sparse matrix arithmetic with direct, iterative and least-squares solvers and proved contracts.
 - [crypto-bigint-rattle](https://github.com/jiayaoqijia/crypto-bigint-rattle) - Fixed-size integers and Montgomery arithmetic after the `crypto-bigint` crate, proved exact; constant time is not proved.
 - [rattle-random](https://github.com/martinshane/rattle-random) - Unbiased integer ranges and resumable shuffles from random words you supply, with proved equal counts.
+- [RattleLearn](https://github.com/niloyir06/RattleLearn) - Machine learning in the style of scikit-learn, with contracts for the exact result of each library function.
 
 ### Databases
 
@@ -786,6 +790,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [redb-rattle](https://github.com/jiayaoqijia/redb-rattle) - Embedded key-value store after `redb`, with a proof that a crash keeps the old or new state.
 - [rattle-store](https://github.com/papaonlegs/rattle-store) - Durable typed record store with secondary indexes, atomic batches and crash recovery, built on rattle-journal.
 - [rattle-query](https://github.com/alexvresearch/rattle-query) - SQL `SELECT` engine for in-memory tables with joins, grouping and subqueries, compared with SQLite.
+- [rattle-framework-store](https://github.com/jtrefry/rattle-framework-store) - Record store that saves several changes together or not at all, in memory, files or PostgreSQL.
 
 ### Graphics, UI and physics
 
@@ -907,6 +912,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [layertrail](https://github.com/BackendCat/layertrail) - Names files that a later layer of a container image deleted or replaced but that can still be read.
 - [rattle-pacman](https://github.com/BackendCat/rattle-pacman) - Reads Arch Linux packages, queries offline roots and plans installs; live upgrades are not supported.
 - [rattle-acl-engine](https://github.com/glebvmx/rattle-acl-engine) - Checks an IPv4 firewall change against operator rules, with a proof or a counterexample packet.
+- [Rattlepack](https://github.com/ananjaemin/rattlepack) - React Native bundler and hot-reload server for Apple silicon, with proved module graph rules.
 
 ### Servers and storage
 
@@ -967,6 +973,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [zipformer-rattle](https://github.com/ttv20/zipformer-rattle) - Speech recognition engine for Zipformer2 models, written in the Rust dialect without proofs.
 - [ds41-fast-rattle](https://github.com/christopherowen/ds41-fast-rattle) - Port of an engine that runs DeepSeek-V4.1-Flash on four DGX Sparks, with proved scheduling and memory paging.
 - [Moult](https://github.com/papaonlegs/moult) - Context store for AI agents, with proved rules for which notes may be changed or forgotten.
+- [Rattleboard](https://github.com/doflip/rattleboard) - Local task board for people and coding agents, with a GTK app, CLI, MCP server and proved claim rules.
 
 ### Finance and blockchain apps
 
@@ -1031,6 +1038,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [Prattle](https://github.com/Mikolaj/Prattle) - Proves that Haskell functions, read as GHC Core, compute the same as AnTT functions.
 - [scx-profs](https://github.com/mattiasgronlund/scx-profs) - Proofs that the exp, log, trigonometric and power functions of SCX round correctly within a stated limit.
 - [rattle-lab (ducks)](https://github.com/ducks/rattle-lab) - Six small migrations checked by AnTT, including a single-weight repair of a neural network.
+- [rattle-ptx](https://github.com/AjayCSE29/rattle-ptx) - Model of NVIDIA PTX kernels with proofs of memory bounds, barriers and the lowering of one kernel.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
