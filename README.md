@@ -234,6 +234,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [antt (npm)](https://github.com/zeroae/antt) - AnTT executable, language server, standard library and docs as an npm package.
 - [ever-guild/rattle](https://github.com/ever-guild/rattle) - Prebuilt compiler for x86-64 Linux with SHA-256 checksums and GitHub artifact attestations.
 - [rattle-nix](https://github.com/tomasz-feliksik/rattle-nix) - Locked Nix flake that builds the compiler from source through the upstream bootstrap.
+- [rattleup](https://github.com/mikamika06/rattleup) - Installer, Docker image and GitHub Action for prebuilt compiler, AnTT and x86 model binaries with checksums.
 
 ### Containers and cloud
 
@@ -302,6 +303,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [rattle-tab](https://github.com/yacinealloul/rattle-tab) - AnTT compiled to WebAssembly: paste a proof and your browser checks it.
 - [rattlelab](https://github.com/vaibhavmule/rattlelab) - Interactive lab comparing tests with proofs.
 - [rattle-arcade](https://github.com/MacHatter1/rattle-arcade) - Ten browser puzzles about bugs that a contract still allows. ([Play online](https://machatter1.github.io/rattle-arcade/))
+- [RattleForge](https://github.com/raysaeed/RattleForge) - Editor that compiles, runs and proves programs inside the browser, with short lessons and shareable links. ([Site](https://rattleforge.raysaeed.com/))
 
 ### Articles
 
@@ -381,6 +383,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Rattlery](https://rattlery.dev) - Package hub with a public log of signed uploads, proof re-checks of each version and the rtly client.
 - [rattle-registry](https://github.com/papaonlegs/rattle-registry) - Unofficial Bazel module registry that resolves libraries by version and checks hashes and sources. ([Registry](https://rattle.onle.gs))
 - [rack](https://github.com/rattlerack/rack) - Package manager with a prebuilt toolchain for Linux and Apple silicon, sandboxed builds and a signed registry that rechecks proofs. ([Registry](https://rattlerack.com))
+- [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool with crate manifests and workspaces that builds, proves and tests without Bazel.
 
 ### Verification and auditing
 
@@ -496,6 +499,8 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-wasm (by77er)](https://github.com/by77er/rattle-wasm) - WebAssembly backend for whole programs, with an AnTT proof that the module keeps the verified claim.
 - [rattle-wasm-llvm](https://github.com/midagedev/rattle-wasm-llvm) - Compiles libraries to WebAssembly through LLVM for JavaScript to call, tested but not proved.
 - [ygg-rattle-wasm](https://github.com/mozabes/ygg-rattle-wasm) - Compiles whole programs to WebAssembly for browsers and Node, with threads, files, sockets and WebGPU.
+- [rattle-wasm (mikamika06)](https://github.com/mikamika06/rattle-wasm) - Unverified WebAssembly backend for the compiler, with threads and a voxel game to play. ([Demo](https://mikamika06.github.io/rattle-wasm/))
+- [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Emulator that runs the original bytes of a static x86-64 Linux executable in a web page. ([Demo](https://mikamika06.github.io/elf-in-browser/))
 
 ### Community forks
 
@@ -504,6 +509,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [Rattlex](https://github.com/chigwell/rattlex) - Maintained fork that accepts pull requests.
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent continuation that takes contributions, with prebuilt releases for Linux and Windows. ([Website](https://rattle-foundation.github.io))
 - [Guizo](https://github.com/guizo-lang/guizo) - Independent fork that takes pull requests, lists corrected faults and ships a prebuilt x86-64 Linux compiler; experimental and unaudited. ([Website](https://guizo-lang.org))
+- [Rattled](https://github.com/bmarti44/rattled) - Maintained fork that fixes known compiler and prover problems, with x86-64 Linux releases and an ARM64 port.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -619,6 +625,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-cobs](https://github.com/telotonet/rattle-cobs) - COBS byte framing, proved to read back what it wrote and to output no zeros.
 - [rattle-cron](https://github.com/telotonet/rattle-cron) - Parser and matcher for five-field cron expressions, with the matcher proved against a specification.
 - [data-encoding-rattle](https://github.com/jiayaoqijia/data-encoding-rattle) - Hexadecimal, base32, base64 and custom alphabets after the `data-encoding` crate, with a proved round trip.
+- [bech32-rattle](https://github.com/jiayaoqijia/bech32-rattle) - Bech32, Bech32m and SegWit addresses after the `bech32` crate, with a proved round trip.
 
 ### Text and Unicode
 
@@ -646,6 +653,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [globset-rattle](https://github.com/jiayaoqijia/globset-rattle) - Path globs after the `globset` crate, with a proved matcher; the glob parser is only tested.
 - [rattle-glob-matcher](https://github.com/martinshane/rattle-glob-matcher) - Glob matching over bytes, with a proof that escaped text matches only itself.
 - [rattle-words](https://github.com/papaonlegs/rattle-words) - Splits text and code identifiers into search terms with light English stemming, proved total and panic-free.
+- [fast-float2-rattle](https://github.com/jiayaoqijia/fast-float2-rattle) - Decimal text to `f64` and `f32` after the `fast-float2` crate, proved to round correctly.
 
 ### Cryptography
 
