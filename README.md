@@ -253,6 +253,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [setup-rattle (CS21B043)](https://github.com/CS21B043/setup-rattle) - GitHub Action with a hash-checked compiler that proves and builds your code.
 - [rattle-action](https://github.com/KevinTCoughlin/rattle-action) - Reusable workflow that builds code with both Rust and Rattle.
 - [Rattlery action](https://github.com/rattlery/action) - GitHub Action that proves packages on pull requests and publishes them to the Rattlery registry without stored keys.
+- [check-can](https://github.com/rattlerack/check-can) - GitHub Action that checks the proofs and runs the tests of a `rack` project.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -439,6 +440,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) - Translates scalar functions to `no_std` Rust for 32-bit RISC-V and checks the machine code in Lean.
 - [rattle-boundary](https://github.com/Folch/rattle-boundary) - Generates runtime checks from contracts for Rust code that calls Rattle libraries.
 - [rattle2](https://github.com/kixel-ai/rattle2) - Translates proved MIR to Rust, and experimentally to LLVM, TypeScript and WebAssembly, for other platforms.
+- [PyRattle (QuicqDev)](https://github.com/QuicqDev/PyRattle) - Runs compiled programs from Python and exchanges text, bytes or JSON over standard I/O.
 
 ### AI agents and skills
 
@@ -456,6 +458,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattlecage](https://github.com/offlineartisan/rattlecage) - Agent skills and portable proofs for optimizing audio and signal-processing code.
 - [Rattle Playbook](https://github.com/umeramin-durrani/rattle-playbook) - Uncompiled contract sketches for payments, booking and permissions, with an agent skill that drafts contracts from specs.
 - [SVMini](https://github.com/kartsan03/svmini) - Local 4B model that writes AnTT proofs, with a hole-search prover that runs on a CPU.
+- [port-to-rattle-anything](https://github.com/NicolasBecasAzagra/port-to-rattle-anything) - Agent skill that ports programs, compares them with the original and then proves contracts.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -606,6 +609,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [base32-rattle](https://github.com/jiayaoqijia/base32-rattle) - Base32 in eleven alphabets after the `base32` crate, proved against a definition; the round trip is only tested.
 - [kdbx](https://github.com/BackendCat/kdbx) - Reads and edits KeePass password files as a library and a command, proved to leave the rest of the file as it was.
 - [rattle-timezones](https://github.com/alexvresearch/rattle-timezones) - UTC and local time conversion for 597 IANA zones, with proved handling of skipped and repeated hours.
+- [rattle-cobs](https://github.com/telotonet/rattle-cobs) - COBS byte framing, proved to read back what it wrote and to output no zeros.
+- [rattle-cron](https://github.com/telotonet/rattle-cron) - Parser and matcher for five-field cron expressions, with the matcher proved against a specification.
 
 ### Text and Unicode
 
@@ -671,6 +676,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rs_merkle-rattle](https://github.com/jiayaoqijia/rs_merkle-rattle) - Merkle trees, proofs and multiproofs after the `rs_merkle` crate, proved against a definition of its trees.
 - [aes-gcm-rattle](https://github.com/jiayaoqijia/aes-gcm-rattle) - AES-GCM authenticated encryption, proved against NIST SP 800-38D; constant time is not proved.
 - [light-poseidon-rattle](https://github.com/jiayaoqijia/light-poseidon-rattle) - Poseidon hash over BN254 with Circom parameters, proved equal to a definition from the paper.
+- [rattle-sha256](https://github.com/martinshane/rattle-sha256) - One-shot and streaming SHA-256, proved against FIPS 180-4.
 
 ### Compression and images
 
@@ -696,6 +702,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-compression](https://github.com/alexvresearch/rattle-compression) - GZIP, zlib, DEFLATE, Snappy, LZ4 and Zstandard, proved to decode whatever they encode.
 - [showexif-engine](https://github.com/kestereverts/showexif-engine) - Reads photo metadata and writes clean copies in WebAssembly, ported from parts of ExifTool, proved panic-free.
 - [webp-rattle](https://github.com/autoformalize-everything/webp-rattle) - Port of the libwebp decoder, proved to give the pixels that the WebP specification gives.
+- [qrcode-rattle](https://github.com/jiayaoqijia/qrcode-rattle) - QR code generator after the `qrcode` crate, with proved error correction; module placement is only tested.
 
 ### Data structures
 
@@ -724,6 +731,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [virtio-queue-rattle](https://github.com/jiayaoqijia/virtio-queue-rattle) - Device side of a virtio split queue, proved against virtio 1.2 for any guest memory.
 - [rstar-rattle](https://github.com/jiayaoqijia/rstar-rattle) - R*-tree of points after the `rstar` crate, proved to return the nearest point and all points in a box.
 - [rattle-threads](https://github.com/alexvresearch/rattle-threads) - Reusable worker threads for loops, scoped jobs and reductions, with results proved to keep their order.
+- [rattle-intervals](https://github.com/telotonet/rattle-intervals) - Sets of `u64` intervals, proved to stay sorted, merged and exact.
 
 ### Math and machine learning
 
