@@ -424,6 +424,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [A64 Crosscheck](https://github.com/ethaenall/a64-crosscheck) - Compares AArch64 machine code on a real processor with the Lean models of two community ARM64 ports.
 - [Rattle Testkit](https://github.com/karthik1219/rattle-testkit) - Repeats Bazel tests, compares results before and after a change, and builds an offline dashboard.
 - [fang (King4s)](https://github.com/King4s/fang) - Separate language whose CLI audits `.rt` and AnTT files for trusted code and axioms.
+- [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm/blob/main/contract-mutate-rt) - Removes or falsifies each contract clause and reports which changes the prover fails to reject.
 
 ### Migration and interop
 
