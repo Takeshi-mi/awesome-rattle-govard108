@@ -998,7 +998,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [antt-distributed](https://github.com/zeroae/antt-distributed) - Distributed systems theory without axioms: linearizability, clocks, CRDTs and the CAP theorem.
 - [rattle-constant-time](https://github.com/jlov7/rattle-constant-time) - Proof that compiled X25519 runs the same instructions and memory addresses for every secret key.
 - [antt-aarch64](https://github.com/zeroae/antt-aarch64) - Model of AArch64 integer, branch and system instructions without axioms, with encoder and decoder proofs.
-- [rattle-dragster](https://github.com/maxproske/rattle-dragster) - Proof that 5.57 is the fastest time the Atari 2600 game Dragster can show.
+- [prove-reality](https://github.com/maxproske/prove-reality) - Proof that 5.57 is the fastest time the Atari 2600 game Dragster can show.
 - [tetris-forever](https://github.com/monism123/tetris-forever) - Proved checker for a strategy table that never loses Tetris, whatever order each bag comes in. ([Play online](https://monism123.github.io/tetris-forever/))
 - [verified-irc-parser](https://github.com/arif7esat/verified-irc-parser) - Model of an IRC parser and its buffer, proved to read the same messages however TCP cuts them.
 - [antt-probability](https://github.com/PeaBrane/antt-probability) - Exact finite probability, with proofs that connect samplers to Markov chains.
