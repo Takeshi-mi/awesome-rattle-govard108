@@ -484,6 +484,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-arm64 (Droptops)](https://github.com/Droptops/rattle-arm64) - Native AArch64 Linux port for DGX Spark-class machines.
 - [Mojave-Rattle](https://github.com/jsschrstrcks1/Mojave-Rattle) - AnTT proof checking natively on arm64 macOS.
 - [antt-macos](https://github.com/hehamalainen/antt-macos) - Both AnTT proof checkers on Apple silicon.
+- [rattle-arm64 (parasxos)](https://github.com/parasxos/rattle-arm64) - Port to Apple silicon and ARM64 Linux, with a Homebrew package and AnTT proofs about specific Linux executables.
 
 ### Other platforms
 
