@@ -427,6 +427,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Rattle Testkit](https://github.com/karthik1219/rattle-testkit) - Repeats Bazel tests, compares results before and after a change, and builds an offline dashboard.
 - [fang (King4s)](https://github.com/King4s/fang) - Separate language whose CLI audits `.rt` and AnTT files for trusted code and axioms.
 - [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm/blob/main/contract-mutate-rt) - Removes or falsifies each contract clause and reports which changes the prover fails to reject.
+- [x86-crosscheck](https://github.com/Vivek0712/x86-crosscheck) - Compares the official x86-64 model with Kraken on the instructions of a verified program, with proofs and processor tests.
+- [Rattle Replay](https://github.com/NabilcodHu7360/rattle-replay) - Records AnTT checks and holds the result when claims, definitions or axioms changed since the last review.
 
 ### Migration and interop
 
@@ -589,6 +591,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-framework-email](https://github.com/jtrefry/rattle-framework-email) - Builds email messages, refuses header injection and sends them through a local mail server.
 - [discord.rt](https://github.com/discord-rt/discord.rt) - Discord bot library with gateway, REST, slash commands and voice; protocol parts are proved, the main library is not.
 - [tungstenite-rattle](https://github.com/jiayaoqijia/tungstenite-rattle) - WebSocket client and server without TLS, with proved frames and messages and a tested handshake.
+- [ipnet-rattle](https://github.com/jiayaoqijia/ipnet-rattle) - IPv4 and IPv6 networks after the `ipnet` crate, with proved membership, subnets and aggregation.
 
 ### Serialization and formats
 
@@ -633,6 +636,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [data-encoding-rattle](https://github.com/jiayaoqijia/data-encoding-rattle) - Hexadecimal, base32, base64 and custom alphabets after the `data-encoding` crate, with a proved round trip.
 - [bech32-rattle](https://github.com/jiayaoqijia/bech32-rattle) - Bech32, Bech32m and SegWit addresses after the `bech32` crate, with a proved round trip.
 - [alloy-rlp-rattle](https://github.com/jiayaoqijia/alloy-rlp-rattle) - Ethereum's RLP encoding after the `alloy-rlp` crate, proved to give each value one encoding.
+- [rattle-outline](https://github.com/papaonlegs/rattle-outline) - Splits Markdown into a flat list of blocks, proved to join back into the exact text.
 
 ### Text and Unicode
 
@@ -661,6 +665,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-glob-matcher](https://github.com/martinshane/rattle-glob-matcher) - Glob matching over bytes, with a proof that escaped text matches only itself.
 - [rattle-words](https://github.com/papaonlegs/rattle-words) - Splits text and code identifiers into search terms with light English stemming, proved total and panic-free.
 - [fast-float2-rattle](https://github.com/jiayaoqijia/fast-float2-rattle) - Decimal text to `f64` and `f32` after the `fast-float2` crate, proved to round correctly.
+- [utf8proc.rt](https://github.com/eschnett/utf8proc.rt) - Unicode normalization, case folding and grapheme breaks ported from utf8proc, proved against the Unicode Standard.
+- [idna-rattle](https://github.com/jiayaoqijia/idna-rattle) - Punycode after the `idna` crate, proved against RFC 3492; whole domain names are not covered.
 
 ### Cryptography
 
@@ -707,6 +713,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [hmac-rattle](https://github.com/jiayaoqijia/hmac-rattle) - HMAC and PBKDF2 over SHA-2 after the `hmac` and `pbkdf2` crates, proved against RFC 2104 and RFC 8018.
 - [bls12_381-rattle](https://github.com/jiayaoqijia/bls12_381-rattle) - BLS12-381 curve, pairing and signatures, proved never to panic, with proved field arithmetic.
 - [x448-rattle](https://github.com/jiayaoqijia/x448-rattle) - X448 key exchange after the `x448` crate, proved against RFC 7748.
+- [bcrypt-rattle](https://github.com/jiayaoqijia/bcrypt-rattle) - Password hashing after the `bcrypt` crate, proved equal to its definition; constant time is not proved.
 
 ### Compression and images
 
@@ -1068,6 +1075,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [rattle-lab (ducks)](https://github.com/ducks/rattle-lab) - Six small migrations checked by AnTT, including a single-weight repair of a neural network.
 - [rattle-ptx](https://github.com/AjayCSE29/rattle-ptx) - Model of NVIDIA PTX kernels with proofs of memory bounds, barriers and the lowering of one kernel.
 - [Roadrunner](https://github.com/pestamichael-max/roadrunner) - Partial C++ checker of exported AnTT proofs that recomputes digests and lists what it could not judge.
+- [AnTT Numerics](https://github.com/PeaBrane/antt-numerics) - Lemmas on error bounds, rounding and thresholds for decisions made with approximate values.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
