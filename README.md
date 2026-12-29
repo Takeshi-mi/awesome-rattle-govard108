@@ -248,6 +248,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [RattleMac](https://github.com/Etan330/rattle-mac) - CLI and MCP server for macOS that runs Rattle and AnTT in a Rosetta 2 container, on an SSH host or on Hetzner Cloud.
 - [rattle-docker](https://github.com/nwnuyhs/rattle-docker) - Docker image of the compiler with slim and proved builds, hash-verified.
 - [rattle-playground (Divij-Bhoj)](https://github.com/Divij-Bhoj/rattle-playground) - GitHub Codespaces setup that builds the compiler from source, with three small proved programs.
+- [containers (rattle-foundation)](https://github.com/rattle-foundation/containers) - Docker images of the foundation's fork and of AnTT alone, rebuilt weekly from hash-checked releases.
 
 ### Continuous integration
 
@@ -592,6 +593,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [discord.rt](https://github.com/discord-rt/discord.rt) - Discord bot library with gateway, REST, slash commands and voice; protocol parts are proved, the main library is not.
 - [tungstenite-rattle](https://github.com/jiayaoqijia/tungstenite-rattle) - WebSocket client and server without TLS, with proved frames and messages and a tested handshake.
 - [ipnet-rattle](https://github.com/jiayaoqijia/ipnet-rattle) - IPv4 and IPv6 networks after the `ipnet` crate, with proved membership, subnets and aggregation.
+- [rattle-telegram](https://github.com/Venius24/rattle-telegram) - Telegram bot library with handlers, keyboards and file upload, using a local tunnel for TLS.
 
 ### Serialization and formats
 
@@ -637,6 +639,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [bech32-rattle](https://github.com/jiayaoqijia/bech32-rattle) - Bech32, Bech32m and SegWit addresses after the `bech32` crate, with a proved round trip.
 - [alloy-rlp-rattle](https://github.com/jiayaoqijia/alloy-rlp-rattle) - Ethereum's RLP encoding after the `alloy-rlp` crate, proved to give each value one encoding.
 - [rattle-outline](https://github.com/papaonlegs/rattle-outline) - Splits Markdown into a flat list of blocks, proved to join back into the exact text.
+- [hex-rattle](https://github.com/jiayaoqijia/hex-rattle) - Hexadecimal text after the `hex` crate, with SIMD code and proved error positions.
 
 ### Text and Unicode
 
@@ -714,6 +717,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [bls12_381-rattle](https://github.com/jiayaoqijia/bls12_381-rattle) - BLS12-381 curve, pairing and signatures, proved never to panic, with proved field arithmetic.
 - [x448-rattle](https://github.com/jiayaoqijia/x448-rattle) - X448 key exchange after the `x448` crate, proved against RFC 7748.
 - [bcrypt-rattle](https://github.com/jiayaoqijia/bcrypt-rattle) - Password hashing after the `bcrypt` crate, proved equal to its definition; constant time is not proved.
+- [scrypt-rattle](https://github.com/jiayaoqijia/scrypt-rattle) - Key derivation with scrypt and PBKDF2, proved against RFC 7914 and RFC 8018; not constant time.
 
 ### Compression and images
 
@@ -772,6 +776,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [radix_trie-rattle](https://github.com/jiayaoqijia/radix_trie-rattle) - Radix trie after the `radix_trie` crate, with proved insertion, removal and longest-prefix lookup.
 - [itertools-rattle](https://github.com/jiayaoqijia/itertools-rattle) - Iterator adaptors after the `itertools` crate, with 23 methods proved against definitions on lists.
 - [reed-solomon-erasure-rattle](https://github.com/jiayaoqijia/reed-solomon-erasure-rattle) - Reed-Solomon storage shards after the `reed-solomon-erasure` crate, proved to recover from known losses.
+- [rattle-graph](https://github.com/0xR3da/rattle-graph) - Compressed sparse row graphs with proved validation, row queries and breadth-first search.
 
 ### Math and machine learning
 
@@ -822,6 +827,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-store](https://github.com/papaonlegs/rattle-store) - Durable typed record store with secondary indexes, atomic batches and crash recovery, built on rattle-journal.
 - [rattle-query](https://github.com/alexvresearch/rattle-query) - SQL `SELECT` engine for in-memory tables with joins, grouping and subqueries, compared with SQLite.
 - [rattle-framework-store](https://github.com/jtrefry/rattle-framework-store) - Record store that saves several changes together or not at all, in memory, files or PostgreSQL.
+- [rattle-pg](https://github.com/danieljohnmorris/rattle-pg) - Async PostgreSQL driver with SCRAM, TLS 1.3 and pooling; the connection state machine is proved.
 
 ### Graphics, UI and physics
 
@@ -834,6 +840,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Rattle Native](https://github.com/RattleNative/rattle-native) - Framework that compiles TSX screens to native Linux desktop apps, with a proved tree diff.
 - [ygg-animation-rattle](https://github.com/mozabes/ygg-animation-rattle) - Plays ygg-animation files in the browser with WebGPU, with proved bounds on every file read.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows, input and 2D drawing on Apple silicon through AppKit and Core Graphics, built without proofs.
+- [badger-softrender](https://github.com/rctejon/badger-softrender) - Software triangle rasterizer with a depth buffer, proved to stay inside the image.
 
 ### Command line
 
@@ -842,6 +849,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-args](https://github.com/by77er/rattle-args) - Derive-based argument parser in the style of clap, proved to accept exactly its grammar.
 - [rattle-process](https://github.com/papaonlegs/rattle-process) - Starts child processes through `posix_spawn`, with pipes, process groups, signals and deadlines.
 - [raisedot](https://github.com/BackendCat/raisedot) - Draws shapes, text, pictures and animations in the terminal with Braille dots, proved against a written specification.
+- [argsmith](https://github.com/freakynit/argsmith) - Argument parser with subcommands, typed values and generated help, without functional contracts.
 
 ### Finance and blockchain
 
